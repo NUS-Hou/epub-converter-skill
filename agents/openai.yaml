@@ -1,0 +1,4 @@
+interface:
+  display_name: "EPUB Pro Converter"
+  short_description: "Convert EPUB to PDF and Markdown"
+  default_prompt: "Use $epub-pro-converter to convert this EPUB into Markdown and PDF."

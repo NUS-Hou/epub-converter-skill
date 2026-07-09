@@ -1,0 +1,6 @@
+ebooklib
+beautifulsoup4
+xhtml2pdf
+markdown
+pypdf
+markdownify
